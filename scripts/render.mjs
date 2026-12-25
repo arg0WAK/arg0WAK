@@ -201,5 +201,7 @@ writeFileSync(new URL('README.md', root), [
     ? cfg.notices.flatMap((n, i) => ['', pic(`notice-${i}-h`, n.label), pic(`notice-${i}`, n.label)])
     : []),
   '',
+    `<p align="center">${linkEntries.map(([label, url], i) => `<a href="${url}">${badge(`link-${i}`, label)}</a>`).join('')}</p>`,
+  '',
 ].join('\n'));
 console.log('render: ok');
