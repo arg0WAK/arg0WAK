@@ -8,7 +8,7 @@ const cfg = JSON.parse(read('data/config.json'));
 const logo = read('data/logo.txt').replace(/\s+$/, '').split('\n');
 
 const THEMES = { dark: ['#f0f6fc', '#8b949e'], light: ['#1f2328', '#6e7781'] };
-const SIZES = { wide: 900, narrow: 420 };
+const SIZES = { wide: 1200, narrow: 420 };
 const DURATION = 2.8; // seconds per glitch loop: lower is faster
 const BURSTS = [[0, 16], [44, 56], [76, 82]]; // glitch windows, in % of the loop
 
