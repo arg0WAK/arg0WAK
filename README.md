@@ -1,58 +1,24 @@
-<pre align="left" style="display: inline-block; text-align: left;">
- ██▀▀▀▀▀█ ██▀▀▀▀▀█ ██▀▀▀▀▀█ ██▀▀▀▀▀█ ██ ██ ██ ██▀▀▀▀▀█ ██   ▄▄▀
- ▒█▀▀▀ ▒█ ▒█▀▀▀▀█▀ ▒█       ▒█    ▒█ ▒█ ▒█ ▒█ ▒█▀▀▀ ▒█ ▒█▀▀▀▀▄
- ▓▓    ▓▓ ▓▓   ▀▀▓ ▓▓ ▀▀▀▀▓ ▓▓    ▓▓ ▓▓ ▓▓ ▓▓ ▓▓    ▓▓ ▓▓    ▓▓
- █▒    █▒ █▒    █▒ █▒    █▒ █▒    █▒ █▒ █▒ █▒ █▒    █▒ █▒    █▒
- ▓░    ▓░ ▓░    ▓░ ▓░    ▓░ ▓░    ▓░ ▓░ ▓░ ▓░ ▓░    ▓░ ▓░    ▓░
- ▒█    ▒█ ▒█    ▒█ ▒█    ▒█ ▒█    ▒█ ▒█ ▒█ ▒█ ▒█    ▒█ ▒█    ▒█
- ░▓    ░▓ ░▓    ░▓ ░▓    ░▓ ░▓    ░▓ ░▓ ░▓ ░▓ ░▓    ░▓ ░▓    ░▓
-  ▒     ▒  ▒     ▒  ▒     ▒  ▒     ▒  ▒  ▒  ▒  ▒     ▒  ▒     ▒
- ▀▀    ▀▀ ▀▀    ▀▀ ▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀ ▀▀    ▀▀ ▀▀    ▀▀
-=================================================================
- > SYSTEM_INFO :: System-level problem solver. Privacy advocate.
-=================================================================
+<!-- Generated file: edit data/config.json, not this one. -->
 
- [ TECH_STACK ]
- > [DK] Docker       > [JS] JavaScript  > [TS] TypeScript
- > [EX] Express      > [RE] React       > [MG] MongoDB
- > [HT] HTML5        > [CS] CSS3        > [SA] Sass
- > [TW] Tailwind     > [BS] Bootstrap   > [MU] Material UI
- > [PU] Pug          > [PH] PHP         > [PY] Python
- > [C+] C++          > [RP] Rasp_Pi     > [NG] Nginx
- > [AW] AWS          > [GC] GCP         > [PR] Prometheus
- > [GF] Grafana      > [GT] Git         > [VC] VS Code
- > [WS] WebStorm
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/logo-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/logo-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/logo-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/logo-wide-light.svg" alt="arg0WAK" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/tagline-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/tagline-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/tagline-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/tagline-wide-light.svg" alt="System-level problem solver. Privacy advocate." width="100%"></picture>
 
------------------------------------------------------------------
- [ FEATURED_REPOSITORIES ]
------------------------------------------------------------------
- > <a href="https://github.com/arg0WAK/WAK1360-Relapse">WAK1360-Relapse</a>    :: Kernel Exploit Chain (PS5 / 7.00-13.60)
- > <a href="https://github.com/arg0WAK/sce-hell0">sce-hell0</a>          :: C/C++ Payload Orchestrator & Homebrew
- > <a href="https://github.com/arg0WAK/WAK505-Core">WAK505-Core</a>        :: Kernel Exploit Chain (PS4 / 5.05)
- > <a href="https://github.com/arg0WAK/WAK1300-Raw">WAK1300-Raw</a>        :: Kernel Exploit Chain (PS4 / 13.00-13.52)
- > <a href="https://github.com/arg0WAK/Hackintosh-UEFI-MSI-B760-13900K">Hackintosh-UEFI...</a> :: OpenCore EFI Config (B760 & 13900K)
- > <a href="https://github.com/arg0WAK/emby-proxy-helper">emby-proxy-helper</a>  :: Emby Proxy Helper (x_x) Shadow_Archive
- > <a href="https://github.com/arg0WAK/telegram-hooker">telegram-hooker</a>    :: Webhook Framework for Telegram
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/h-projects-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/h-projects-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/h-projects-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/h-projects-wide-light.svg" alt="Projects" width="100%"></picture>
+<a href="https://github.com/arg0WAK/WAK1360-Relapse"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-0-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-0-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-0-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-0-wide-light.svg" alt="WAK1360-Relapse: Kernel Exploit Chain (PS5 / 7.00-13.60)" width="100%"></picture></a>
+<a href="https://github.com/arg0WAK/sce-hell0"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-1-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-1-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-1-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-1-wide-light.svg" alt="sce-hell0: C/C++ Payload Orchestrator &amp; Homebrew" width="100%"></picture></a>
+<a href="https://github.com/arg0WAK/WAK505-Core"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-2-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-2-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-2-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-2-wide-light.svg" alt="WAK505-Core: Kernel Exploit Chain (PS4 / 5.05)" width="100%"></picture></a>
+<a href="https://github.com/arg0WAK/WAK1300-Raw"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-3-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-3-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-3-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-3-wide-light.svg" alt="WAK1300-Raw: Kernel Exploit Chain (PS4 / 13.00-13.52)" width="100%"></picture></a>
+<a href="https://github.com/arg0WAK/Hackintosh-UEFI-MSI-B760-13900K"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-4-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-4-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-4-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-4-wide-light.svg" alt="Hackintosh-UEFI-MSI-B760-13900K: OpenCore EFI Config (B760 &amp; 13900K)" width="100%"></picture></a>
+<a href="https://github.com/arg0WAK/emby-proxy-helper"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-5-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-5-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-5-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-5-wide-light.svg" alt="emby-proxy-helper: Emby Proxy Helper (x_x) Shadow_Archive" width="100%"></picture></a>
+<a href="https://github.com/arg0WAK/telegram-hooker"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-6-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-6-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-6-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/project-6-wide-light.svg" alt="telegram-hooker: Webhook Framework for Telegram" width="100%"></picture></a>
 
------------------------------------------------------------------
- [ DNS_ROUTING_NODE ] 
------------------------------------------------------------------
- > PRIMARY_IP       :: 35.209.229.156
- > SECONDARY_IP     :: 0.0.0.0
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/h-stack-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/h-stack-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/h-stack-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/h-stack-wide-light.svg" alt="Stack" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/stack-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/stack-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/stack-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/stack-wide-light.svg" alt="LANG: JavaScript, TypeScript, C++, Python, PHP; WEB: React, Express, MongoDB, HTML5, CSS3, Sass, Pug, Tailwind, Bootstrap, Material UI; OPS: Docker, Nginx, AWS, GCP, Prometheus, Grafana, Raspberry Pi; TOOLS: Git, VS Code, WebStorm" width="100%"></picture>
 
- [ SYSTEM_BEHAVIOR ]
- * Auto-Redirection :: Accessing User's Guide detects PS4/PS5
-                       model & firmware, automatically routing
-                       to the correct exploit host.
- * Privacy_Shield   :: Intentionally blocks *.playstation.net 
-                       to prevent telemetry and sys-updates.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-0-h-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-0-h-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-0-h-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-0-h-wide-light.svg" alt="DNS_ROUTING_NODE" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-0-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-0-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-0-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-0-wide-light.svg" alt="DNS_ROUTING_NODE" width="100%"></picture>
 
------------------------------------------------------------------
- [ SYS.NOTICE: SECURE MIRROR ] 
------------------------------------------------------------------
- > Shadow_Archive   :: <a href="https://git.requestx.dev">https://git.requestx.dev</a>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-1-h-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-1-h-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-1-h-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-1-h-wide-light.svg" alt="SYS.NOTICE: SECURE MIRROR" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-1-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-1-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-1-wide-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/notice-1-wide-light.svg" alt="SYS.NOTICE: SECURE MIRROR" width="100%"></picture>
 
-=================================================================
- <a href="https://twitter.com/arg0WAK">[ INITIATE_CONTACT :: 𝕏 @arg0WAK ]</a>
-=================================================================
-</pre>
+<p align="center"><a href="https://twitter.com/arg0WAK"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/link-0-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/link-0-light.svg" alt="𝕏 @arg0WAK"></picture></a><a href="https://git.requestx.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/link-1-dark.svg"><img src="https://raw.githubusercontent.com/arg0WAK/arg0WAK/HEAD/assets/link-1-light.svg" alt="Shadow_Archive"></picture></a></p>

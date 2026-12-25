@@ -1,0 +1,91 @@
+{
+  "user": "arg0WAK",
+  "tagline": "System-level problem solver. Privacy advocate.",
+  "stack": {
+    "LANG": [
+      "JavaScript",
+      "TypeScript",
+      "C++",
+      "Python",
+      "PHP"
+    ],
+    "WEB": [
+      "React",
+      "Express",
+      "MongoDB",
+      "HTML5",
+      "CSS3",
+      "Sass",
+      "Pug",
+      "Tailwind",
+      "Bootstrap",
+      "Material UI"
+    ],
+    "OPS": [
+      "Docker",
+      "Nginx",
+      "AWS",
+      "GCP",
+      "Prometheus",
+      "Grafana",
+      "Raspberry Pi"
+    ],
+    "TOOLS": [
+      "Git",
+      "VS Code",
+      "WebStorm"
+    ]
+  },
+  "projects": [
+    [
+      "WAK1360-Relapse",
+      "Kernel Exploit Chain (PS5 / 7.00-13.60)"
+    ],
+    [
+      "sce-hell0",
+      "C/C++ Payload Orchestrator & Homebrew"
+    ],
+    [
+      "WAK505-Core",
+      "Kernel Exploit Chain (PS4 / 5.05)"
+    ],
+    [
+      "WAK1300-Raw",
+      "Kernel Exploit Chain (PS4 / 13.00-13.52)"
+    ],
+    [
+      "Hackintosh-UEFI-MSI-B760-13900K",
+      "OpenCore EFI Config (B760 & 13900K)"
+    ],
+    [
+      "emby-proxy-helper",
+      "Emby Proxy Helper (x_x) Shadow_Archive"
+    ],
+    [
+      "telegram-hooker",
+      "Webhook Framework for Telegram"
+    ]
+  ],
+  "links": {
+    "𝕏 @arg0WAK": "https://twitter.com/arg0WAK",
+    "Shadow_Archive": "https://git.requestx.dev"
+  },
+  "notices": [
+    {
+      "label": "DNS_ROUTING_NODE",
+      "lines": [
+        "PRIMARY_IP    :: 35.209.229.156",
+        "SECONDARY_IP  :: 0.0.0.0",
+        "",
+        "* Auto-Redirection :: Detects PS4/PS5 model & firmware, routes to host.",
+        "* Privacy_Shield   :: Blocks *.playstation.net to stop telemetry & updates."
+      ]
+    },
+    {
+      "label": "SYS.NOTICE: SECURE MIRROR",
+      "lines": [
+        "Shadow_Archive   :: https://git.requestx.dev"
+      ]
+    }
+  ]
+}
